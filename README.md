@@ -77,9 +77,5 @@ The screen is drawn one dot at a time, left to right and top to bottom, 60 times
 | Image is shifted or doesn't fill the screen | Use the monitor/TV's **PC Settings** (Horizontal/Vertical Position, Sampling Clock, Clock Phase). |
 | Monitor says "No signal" | Select the VGA input on the monitor and check that the board's DONE LED is on. |
 
-## Author
 
-Marwan
-# VGA_FOR_FUN
-# VGA_FOR_FUN
 # VGA_FOR_FUN
