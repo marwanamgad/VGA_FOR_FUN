@@ -1,4 +1,4 @@
-# Nexys 4 DDR VGA Projects
+# Nexys 4 DDR VGA Mini Fun Projects
 
 Projects that use Verilog to drive a VGA monitor from the **Digilent Nexys 4 DDR** FPGA board (Xilinx Artix-7). Each project is in its own folder and has its own README, source code, build scripts, and photos or videos of the result.
 
