@@ -2,7 +2,7 @@
 
 A VGA test pattern written in Verilog for the **Nexys 4 DDR**. It fills a 640×480 @ 60 Hz screen with 7 full-height color bars: white, yellow, cyan, green, magenta, red and blue.
 
-![Color bars on the TV](media/color_bars_on_tv.jpg)
+![Color bars on the TV](media/vga_clr_bars.jpeg)
 
 *An early version of the pattern (with a gray ramp along the bottom) running on a Toshiba REGZA TV over VGA.*
 
@@ -44,7 +44,6 @@ vivado -mode batch -source program.tcl   # program the board
 
 Turn **SW0 ON** to show the red border. Then use the screen's **PC Settings** menu:
 
-![TV PC settings menu](media/tv_pc_settings.jpg)
 
 - **Horizontal / Vertical Position:** move the image until the border touches all 4 edges
 - **Sampling Clock:** adjust the width if the right edge is cut off
