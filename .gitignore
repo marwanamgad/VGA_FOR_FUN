@@ -1,0 +1,9 @@
+# Vivado build output (rebuild with build.tcl)
+build/
+.Xil/
+*.log
+*.jou
+*.str
+*.dcp
+*.bit
+usage_statistics_webtalk.*
